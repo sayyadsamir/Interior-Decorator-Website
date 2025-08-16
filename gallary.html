@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Home Decorator</title>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="Second/interior_decorator.css">
+    <!-- AOS CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AOS JS -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+    <script src="gallary.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="imgs_heade_gallary">
+            <!-- <video autoplay muted loop id="myVideo">
+                <source
+                    src="https://videocdn.cdnpk.net/videos/56a7d9eb-5269-5002-bad6-d809610f36e1/horizontal/previews/clear/small.mp4?token=exp=1753350607~hmac=2b884f937966df2caee80222acc72dd4a45f14e7e26f246a1186c2543588bb8c"
+                    type="video/mp4">
+            </video> -->
+            <nav class="navbar navbar-expand-lg " style="position: fixed; z-index: 2;">
+                <div class="container">
+                    <a class="navbar-brand" href="#">
+                        <img class="nav_logo mt-2"
+                            src="https://t3.ftcdn.net/jpg/00/93/45/70/240_F_93457089_dHTmgrVqsaZ0S5svrDThnFIEPT0iOhVs.jpg"
+                            alt="">
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse mt-2" id="navbarNavDropdown">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0 nav_btns d-flex gap-2">
+                            <li class="nav-item">
+                                <a class="nav-link" aria-current="page" href="interior_decorator.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="about.html">About</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="gallary.html">Gallary</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="blog.html">Blog</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="Contact.html">Contact Us</a>
+                            </li>
+                        </ul>
+                        <!-- <div class="nav_btns d-flex gap-2">
+                            <button class="nav_btn">Log In</button>
+                            <button class="nav_btn">Sign In</button>
+                        </div> -->
+                    </div>
+                </div>
+            </nav>
+
+            <div class="header_texts" style="position: relative; z-index: 1;">
+                <span class="heading">
+                    WELCOME TO GALLARY
+                </span>
+                <br>
+
+            </div>
+        </div>
+        </div>
+
+
+
+        <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+            aria-labelledby="staticBackdropLabel">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="staticBackdropLabel">Modal title
+                        </h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+
+                        <h5 id="modalTitle"></5>
+
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Understood</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="container-fluid gallery">
+            <div class="container">
+                <h2 class="text-center mb-5 titles">Beautiful Image Gallery</h2>
+
+                <div class="search-container">
+                    <input type="text" id="searchInput" class="search-input form-control" placeholder="Search here..." />
+                    <button class="search-button" id="search_btn">Search</button>
+                </div>
+
+                <div class="container">
+                    <div class="row">
+
+                        <div class="col-md-12 gallary_buttons">
+                            <div class="row g-1">
+
+                                <div class="col-6 col-sm-4 col-md-2">
+                                    <button class="btn all" data-filter="all">All</button>
+                                </div>
+
+                                <div class="col-6 col-sm-4 col-md-2">
+                                    <button class="btn Glass" data-filter="glass">Glass</button>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-2">
+                                    <button class="btn Fan" data-filter="fan">Fan</button>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-2">
+                                    <button class="btn Chear" data-filter="chair">Chear</button>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-2">
+                                    <button class="btn Kichen" data-filter="kitchen">Kichen</button>
+                                </div>
+                                <div class="col-6 col-sm-4 col-md-2">
+                                    <button class="btn Beadroom" data-filter="bedroom">Beadrooms</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-lg-4 col-md-6 col-sm-12 image-group" id="glass">
+                        <div class="gallery-img-container ">
+                            <img src="https://dlifeinteriors.com/wp-content/uploads/2023/08/1-1.jpg" alt="Nature"
+                                class="gallery-img">
+                            <div class="img-overlay">
+                                <i class="fas fa-search-plus zoom-icon"></i>
+                                <h3 class="img-title">Nature Beauty</h3>
+                                <p class="img-description">Beautiful landscape of untouched nature</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 2 -->
+                    <div class="col-lg-4 col-md-6 col-sm-12 image-group" id="glass">
+                        <div class="gallery-img-container ">
+                            <img src="https://dlifeinteriors.com/wp-content/uploads/2024/05/01-scaled.jpg" alt="City"
+                                class="gallery-img">
+                            <div class="img-overlay">
+                                <i class="fas fa-search-plus zoom-icon"></i>
+                                <h3 class="img-title">Urban Life</h3>
+                                <p class="img-description">Vibrant cityscape with modern architecture</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 3 -->
+                    <div class="col-lg-4 col-md-6 col-sm-12 image-group" id="Chear">
+                        <div class="gallery-img-container ">
+                            <img src="https://dlifeinteriors.com/wp-content/uploads/2023/08/7-1.jpg" alt="Animal"
+                                class="gallery-img">
+                            <div class="img-overlay">
+                                <i class="fas fa-search-plus zoom-icon"></i>
+                                <h3 class="img-title">Wild Animals</h3>
+                                <p class="img-description">Majestic creatures in their natural habitat</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 4 -->
+                    <div class="col-lg-4 col-md-6 col-sm-12 image-group" id="fan">
+                        <div class="gallery-img-container ">
+                            <img src="https://cdn.pixabay.com/photo/2020/02/20/06/24/sofa-4864034_1280.jpg" alt="Food"
+                                class="gallery-img">
+                            <div class="img-overlay">
+                                <i class="fas fa-search-plus zoom-icon"></i>
+                                <h3 class="img-title">Delicious Food</h3>
+                                <p class="img-description">Gourmet dishes that will make you hungry</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 5 -->
+                    <div class="col-lg-4 col-md-6 col-sm-12 image-group" id="Kichen">
+                        <div class="gallery-img-container ">
+                            <img src="https://cdn.pixabay.com/photo/2020/12/16/00/10/home-5835289_1280.jpg" alt="Travel"
+                                class="gallery-img">
+                            <div class="img-overlay">
+                                <i class="fas fa-search-plus zoom-icon"></i>
+                                <h3 class="img-title">Travel Destinations</h3>
+                                <p class="img-description">Beautiful places you should visit</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-sm-12 image-group" id="Beadroom">
+                        <div class="gallery-img-container " data-type="Beadroom">
+                            <img src="https://cdn.pixabay.com/photo/2016/12/10/14/41/knife-block-1897410_1280.jpg"
+                                alt="Travel" class="gallery-img">
+                            <div class="img-overlay">
+                                <i class="fas fa-search-plus zoom-icon"></i>
+                                <h3 class="img-title">Creative Art</h3>
+                                <p class="img-description">Inspiring artworks from talented artists</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section>
+
+    </section>
+
+    <footer class="site-footer mt-5">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <h2>
+                            <img class="nav_logo"
+                                src="https://t3.ftcdn.net/jpg/00/93/45/70/240_F_93457089_dHTmgrVqsaZ0S5svrDThnFIEPT0iOhVs.jpg"
+                                alt="">
+                        </h2>
+                    </div>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                    </div>
+                    <p class="footer-newsletter">Subscribe to our newsletter</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+
+                <div class="footer-links">
+                    <div class="links-column">
+                        <!-- <h3>Company</h3> -->
+                        <ul>
+                            <li><a href="">About</a></li>
+                            <li><a href="">For business</a></li>
+                            <li><a href="">Documentation</a></li>
+                            <li><a href="">Blog</a></li>
+                            <li><a href="">Kitchen floor planner</a></li>
+                            <li><a href="">Garage planner</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="links-column">
+                        <!-- <h3>Planners</h3> -->
+                        <ul>
+                            <li><a href="">Terms of service</a></li>
+                            <li><a href="">Privacy policy</a></li>
+                            <li><a href="">Gym floor planner</a></li>
+                            <li><a href="">Room planner</a></li>
+                            <li><a href="">Bathroom planner</a></li>
+                            <li><a href="">Gym floor planner</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="links-column">
+                        <!-- <h3>Resources</h3> -->
+                        <ul>
+                            <li><a href="">Video Tutorials</a></li>
+                            <li><a href="">Start project</a></li>
+                            <li><a href="">Our advantage</a></li>
+                            <li><a href="">Floor plan software</a></li>
+                            <li><a href="">Home office design</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2023 Your Company Name. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
